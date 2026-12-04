@@ -28,7 +28,6 @@ def merge_sort4(m):
     middle = len(m) // 2
     leftMiddle = middle // 2
     rightMiddle = middle + leftMiddle
-
     # Split the list at the pivots
     first = m[:leftMiddle]
     second = m[leftMiddle:middle]

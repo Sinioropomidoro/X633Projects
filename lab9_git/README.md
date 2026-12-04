@@ -252,4 +252,25 @@ Branches and ff-merge
 
 2. git add mergesort.py и комит его 
 
-3. git switch -c 
+3. git switch -c Mergesort-Impl
+
+4. Содежимое файла mergesort.py меняем на содержимое left.py из приложения
+
+5. Commit changes
+
+6. git switch main и меняем содержимое файла mergesort.py на содержимое файла left.py из приложения
+
+7. Commit changes
+
+8. git log --oneline --graph вывод
+![alt text](image-60.png)
+
+9. git branch вывод
+![alt text](image-61.png)
+
+10. Merge Mergesort-Impl и main ветки
+![alt text](image-62.png)
+
+11. исправление всех merge конфликтов и пуш изменений в main
+
+12. Push результатов
