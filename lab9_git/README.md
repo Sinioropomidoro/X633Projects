@@ -244,3 +244,12 @@ Branches and ff-merge
 ![alt text](image-59.png)
 
 11. Push changes
+
+#Merge конфликты для сортировки MergeSort на python. Содержимое
+#base.py, lefty.py и righty.py находится в конце этого документа.
+
+1. Создадим файл megesort.py с содержимом из приложения base.py в ветке main
+
+2. git add mergesort.py и комит его 
+
+3. git switch -c 
