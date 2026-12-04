@@ -1,276 +1,275 @@
-Отчет о проделанной работе с шагами
+# Отчёт о проделанной работе с шагами
 
-0. Login to Git acc
+0. Вход в аккаунт Git
 
-Оценка 3:
+## Оценка 3:
 
-1. Used command git status
+1. Использована команда `git status`
 ![alt text](image.png)
 
-2. Describing git log command
+2. Описание команды `git log`
 ![alt text](image-1.png)
 
-3. Created file with name sort.c
+3. Создан файл с именем sort.c
 
-4. Git status output
+4. Вывод `git status`
 ![alt text](image-2.png)
 
-5. One file was moved to staged changes
+5. Один файл перемещён в проиндексированные изменения (staged)
 ![alt text](image-3.png)
 
-6. Git status output
+6. Вывод `git status`
 ![alt text](image-4.png)
 
-7. Commit Sort.c with text: "Added a random Sort algoritm"
+7. Коммит sort.c с текстом: "Added a random Sort algoritm"
 
-8. Git status output
+8. Вывод `git status`
 ![alt text](image-5.png)
 
-9. Change file with name sort.c by adding a comment with random text
+9. Изменён файл sort.c: добавлен комментарий со случайным текстом
 
-10. Git status output
+10. Вывод `git status`
 ![alt text](image-6.png)
 
-11. Add changed file with command git add
+11. Изменённый файл добавлен командой `git add`
 ![alt text](image-7.png)
 
-12. Git status output
+12. Вывод `git status`
 ![alt text](image-8.png)
 
-13. Git status output 
+13. Вывод `git status`
 ![alt text](image-9.png)
 
-14. Commit changed sort.c file 
+14. Коммит изменённого файла sort.c
 
-15. Git status and log output
+15. Вывод `git status` и `git log`
 ![alt text](image-10.png)
-to log was added 2 or 3 paragraph with changes in folder and by who it was made
+В лог добавились 2-3 абзаца с информацией об изменениях в папке и о том, кем они были сделаны
 
-16. Used command git push
+16. Использована команда `git push`
 ![alt text](image-11.png)
 
-BRANCHES
+## BRANCHES
 
-1. Used command git branch mybranch
+1. Использована команда `git branch mybranch`
 
-2. Used git branch 
+2. Использована команда `git branch`
 
-3. Used git switch mybranch 
+3. Использована команда `git switch mybranch`
 
 1-3 ![alt text](image-12.png)
 
-4. Git status output
+4. Вывод `git status`
 ![alt text](image-13.png)
 
-5. Check what i'm in right branch
+5. Проверка, что я нахожусь в нужной ветке
 
-6. Maked 2 new files with names file1.txt wich
-include my name
+6. Созданы 2 новых файла, file1.txt содержит моё имя
 
-7. Add file and commit it
+7. Файл добавлен и закоммичен
 ![alt text](image-14.png)
 
-8. Used command git log with parametres --online and --graph
+8. Использована команда `git log` с параметрами `--oneline` и `--graph`
 ![alt text](image-15.png)
 
-9. switch branch to master(main)
+9. Переключение на ветку master (main)
 ![alt text](image-16.png)
 
-10. Used command git log with parametres --online and --graph
+10. Использована команда `git log` с параметрами `--oneline` и `--graph`
 ![alt text](image-17.png)
 
-11. Added new file with hame file2.txt and commited
+11. Добавлен новый файл file2.txt и закоммичен
 ![alt text](image-18.png)
 
-12. Used command git log with parametres --oneline --graph --all
+12. Использована команда `git log` с параметрами `--oneline --graph --all`
 ![alt text](image-19.png)
 
-13. Branch main switched to mybranche
+13. Ветка main переключена на mybranch
 ![alt text](image-20.png)
 
 14. Наш file2.txt пропал?
 и да и нет
 
-15. Used command git diff mybranch main
+15. Использована команда `git diff mybranch main`
 ![alt text](image-21.png)
 
-16. Commited all screenshots and README.md file
+16. Закоммичены все скриншоты и файл README.md
 ![alt text](image-22.png)
 
-#Будет на один комит больше т.к. забыл подгрузить самый последний скрин + 17. запушены изменения в ветке main 
+#Будет на один коммит больше, т.к. забыл подгрузить самый последний скрин + 17. запушены изменения в ветке main
 
-Оценка 4:
+## Оценка 4:
 
-1. Branch main switched to mybranch 
+1. Ветка main переключена на mybranch
 
-2. Changes with massive on sort.c file 
+2. Внесены изменения в массив в файле sort.c
 
-3. Used command git diff to see changes
+3. Использована команда `git diff`, чтобы посмотреть изменения
 ![alt text](image-23.png)
 
-4. git diff --staged output:
+4. Вывод `git diff --staged`:
 ![alt text](image-25.png)
 
-5. sort.c added to staged
-![alt text](image-24.png)  
+5. sort.c добавлен в staged
+![alt text](image-24.png)
 
-6. git diff output info about readme file
+6. Вывод `git diff` с информацией о файле readme
 ![alt text](image-26.png)
 
-7. git diff --staged output info about file in staged changes
+7. Вывод `git diff --staged` с информацией о файле в staged-изменениях
 ![alt text](image-27.png)
 
-8. From sort.c removed one numb into array 
+8. Из sort.c удалено одно число из массива
 
-9. git diff output info about all changes
+9. Вывод `git diff` с информацией обо всех изменениях
 ![alt text](image-28.png)
 
-10. git cnahges --staged output info about all staged changes (changes into array)
+10. Вывод `git diff --staged` с информацией обо всех staged-изменениях (изменения в массиве)
 ![alt text](image-29.png)
 
-11. Discribe what's happening:
-I'm just doing 9th lab
+11. Опишите, что происходит:
+Я просто делаю 9-ю лабу
 
-12. git status output:
+12. Вывод `git status`:
 ![alt text](image-30.png)
 
-13. Used command git resore --staged sort.c
+13. Использована команда `git restore --staged sort.c`
 
-14. git status output:
+14. Вывод `git status`:
 ![alt text](image-31.png)
 
-15. Added changes and commit was made
+15. Изменения добавлены, коммит создан
 ![alt text](image-32.png)
 
-16. How does journal looks, by output command git log
+16. Как выглядит журнал, вывод команды `git log`
 ![alt text](image-33.png)
 
-17. Added printf("hello git\n"); to main() in file sort.c
+17. В main() в файле sort.c добавлено `printf("hello git\n");`
 
-18. File sort.c still include sort func and now greetings to git had added
+18. Файл sort.c по-прежнему содержит функцию сортировки, и теперь в нём добавлено приветствие git
 
-19. git status output:
+19. Вывод `git status`:
 ![alt text](image-34.png)
 
-20. Used command git restore sort.c
+20. Использована команда `git restore sort.c`
 ![alt text](image-35.png)
 
-21. sort.c still include sort func and greetings to git
+21. sort.c по-прежнему содержит функцию сортировки и приветствие git
 
-22. git status output 
+22. Вывод `git status`
 ![alt text](image-36.png)
 
-23. git pushed
+23. Выполнен `git push`
 
-Branches and ff-merge
+## Ветки и ff-merge
 
-1. Made file greeting.txt, index and commit it with message “Add file greeting.txt”
+1. Создан файл greeting.txt, добавлен в индекс и закоммичен с сообщением "Add file greeting.txt"
 ![alt text](image-37.png)
 
-2. Add word hello to file, index and cimmit it with message "Add content to greeting.txt"
+2. В файл добавлено слово hello, файл проиндексирован и закоммичен с сообщением "Add content to greeting.txt"
 ![alt text](image-38.png)
 
-3. 4. Made new branch with name feature/uppercase
+3. 4. Создана новая ветка с именем feature/uppercase
 ![alt text](image-39.png)
 
-5. git satus output
+5. Вывод `git status`
 ![alt text](image-40.png)
 
-6. changed hello to HELLO in file greeting.txt
+6. В файле greeting.txt hello заменено на HELLO
 
-7. Add and commit changes with greeting.txt
+7. Изменения в greeting.txt добавлены и закоммичены
 ![alt text](image-41.png)
 
-8. Git branch output
+8. Вывод `git branch`
 ![alt text](image-42.png)
 
-9. git log --online --graph --all output
+9. Вывод `git log --oneline --graph --all`
 ![alt text](image-43.png)
 
-10. Switch to main branch #README.md was commited for it
+10. Переключение на ветку main #для неё был закоммичен README.md
 ![alt text](image-44.png)
 
-11. used cat to see content of greetings.txt
+11. Использован `cat`, чтобы посмотреть содержимое greetings.txt
 ![alt text](image-45.png)
 
-12. Look for diffs between main and feature/uppercase branches
+12. Просмотр различий между ветками main и feature/uppercase
 ![alt text](image-46.png)
 
-13. Merge branches 
+13. Слияние веток
 ![alt text](image-47.png)
 
-14. Use cat to see greeting.txt content
+14. Использован `cat`, чтобы посмотреть содержимое greeting.txt
 ![alt text](image-48.png)
 
-15. Delete feature/uppercase branch
+15. Удалена ветка feature/uppercase
 ![alt text](image-49.png)
 
-16. Merge mybranch and main #already was made
+16. Слияние mybranch и main #уже было выполнено
 ![alt text](image-50.png)
 
-17. git log --oneline --graph --all output
+17. Вывод `git log --oneline --graph --all`
 ![alt text](image-51.png)
 
-18. Push all
+18. Запушено всё
 ![alt text](image-52.png)
 
-Оценка 5: 
+## Оценка 5:
 
-1. Make branch branch1
+1. Создана ветка branch1
 ![alt text](image-53.png)
 
-2. Use command echo "this is a relevant fact" > file.txt
+2. Использована команда `echo "this is a relevant fact" > file.txt`
 
-3. Commit it
+3. Коммит
 
-4. Branch branch1 switched to main and used command echo "This is an indispensable truth!" > file.txt
+4. Ветка branch1 переключена на main и использована команда `echo "This is an indispensable truth!" > file.txt`
 ![alt text](image-54.png)
 
-5. Commit changes to main
+5. Коммит изменений в main
 ![alt text](image-55.png)
 
-6. git log --oneline --graph --all output
+6. Вывод `git log --oneline --graph --all`
 ![alt text](image-56.png)
 
-7. Merge branches main and branch1 
+7. Слияние веток main и branch1
 ![alt text](image-57.png)
 
-8. git status output
+8. Вывод `git status`
 ![alt text](image-58.png)
 
-9. Accepted both changes in file.txt to remove conflict 
+9. Приняты оба изменения в file.txt, чтобы убрать конфликт
 
-10. git log --oneline --graph
+10. `git log --oneline --graph`
 ![alt text](image-59.png)
 
-11. Push changes
+11. Пуш изменений
 
-#Merge конфликты для сортировки MergeSort на python. Содержимое
+#Merge-конфликты для сортировки MergeSort на python. Содержимое
 #base.py, lefty.py и righty.py находится в конце этого документа.
 
-1. Создадим файл megesort.py с содержимом из приложения base.py в ветке main
+1. Создадим файл megesort.py с содержимым из приложения base.py в ветке main
 
-2. git add mergesort.py и комит его 
+2. `git add mergesort.py` и коммит его
 
-3. git switch -c Mergesort-Impl
+3. `git switch -c Mergesort-Impl`
 
-4. Содежимое файла mergesort.py меняем на содержимое left.py из приложения
+4. Содержимое файла mergesort.py меняем на содержимое left.py из приложения
 
-5. Commit changes
+5. Коммит изменений
 
-6. git switch main и меняем содержимое файла mergesort.py на содержимое файла left.py из приложения
+6. `git switch main` и меняем содержимое файла mergesort.py на содержимое файла left.py из приложения
 
-7. Commit changes
+7. Коммит изменений
 
-8. git log --oneline --graph вывод
+8. Вывод `git log --oneline --graph`
 ![alt text](image-60.png)
 
-9. git branch вывод
+9. Вывод `git branch`
 ![alt text](image-61.png)
 
-10. Merge Mergesort-Impl и main ветки
+10. Слияние веток Mergesort-Impl и main
 ![alt text](image-62.png)
 
-11. исправление всех merge конфликтов и пуш изменений в main
+11. Исправление всех merge-конфликтов и пуш изменений в main
 
-12. Push результатов
+12. Пуш результатов
