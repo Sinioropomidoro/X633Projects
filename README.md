@@ -30,7 +30,7 @@
 * [Практическое 7. Строки](Lab07_Stroki)
 * [Практическое 8. Динамическая память](Lab08_dynamic_mem)
 * [Практическое 9. Git](Lab09_git)
-* [Практическое 10. Структуры](Lab10_typo-finder)
+* [Практическое 10. Структуры](https://github.com/Sinioropomidoro/typo-finder)
 
 
 <h2>👤 Об авторе</h2>
